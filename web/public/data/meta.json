@@ -1,7 +1,8 @@
 {
-  "fetchedAt": "2026-12-10T05:09:16Z",
+  "fetchedAt": "2026-12-10T21:08:16Z",
   "counts": {
-    "starlink": 10554,
+    "starlink": 10551,
+    "oneweb": 651,
     "kuiper": 391
   }
 }
